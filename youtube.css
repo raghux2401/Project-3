@@ -1,0 +1,229 @@
+body{
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    background-color: #000;
+    color: #fff;
+}
+
+.container{
+    height: 100vh;
+    padding: 0;
+}
+
+.header{
+    height: 3.5rem;
+    width: 100%;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: #000;
+}
+
+.mid{
+    background-color:#0000;
+    height: 914px;
+    width: 100%;
+    display: flex;
+}
+
+.sidebar{
+    width: 4rem;
+    background-color:#0000;
+}
+
+.content{
+    height: 914px;
+    width: 100%;
+    background-color: black;
+    margin-left: 4rem;
+    margin-top: 3.5rem;
+}
+
+
+.history{
+    height: 3.5rem;
+    width: 100%;
+    background-color:black;
+}
+
+.main-content{
+    background-color:black;
+    width: 100%;
+    margin-left: 1.5rem;
+    margin-top: 0.1rem;
+}
+
+.youtubein{
+    padding: 16px;
+}
+
+.search{
+    display: flex;
+    align-items: center;
+    background-color: #212121;
+    border-radius: 18px;
+    width: 300px;
+    gap: 10px;
+}
+
+.searchbar{
+    background:transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 16px;
+    flex: 1;
+    background-color: black;
+}
+
+.search{
+    height: 40px;
+    width: 545px;
+    background-color: black;
+    border: 0.5px solid #212121;
+    cursor: pointer;
+}
+
+
+i{
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 1px;
+}
+
+.creatbtn{
+    background-color: #212121;
+    color: white;
+    padding: 8px 24px;
+    border-radius: 50px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.fa-bars{
+    padding-bottom: 30px;
+    padding-left: 15.5px;
+}
+
+.youvid{
+    padding-top:30px
+}
+
+.mic{
+    position: absolute;
+    left :71.5%;
+    background-color: #212121;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.fa-microphone{
+    position: absolute;
+    top: 10px;
+    left: -2px;
+}
+
+/* above headerr */
+
+.sidebar{
+    display: inline-block;
+    background-color: #000;
+    color: #fff;
+    padding: 16px 10px 14px;
+    position:fixed;
+    top: 3.5rem;
+    left: 0;
+    height: calc(100vh - 3.5rem);
+}
+
+p{
+    font-size:x-small;
+}
+
+.home, .trending, .sub, .you, .downloads{
+    padding-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: ease-in;     
+}
+
+/* history */
+.history{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 0 6px;
+    overflow: hidden;
+    padding-bottom: 25px;
+}
+
+.viewed{
+    height: 32px;
+    width: 62px;
+    padding: 0 4px;
+    background-color: #212121;
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.main-content{
+    /* padding-left: 18px; */
+    display: flex;
+    flex-wrap:wrap;
+    overflow: auto;
+    
+}
+
+.video{
+    height: 284px;
+    width: 278px;
+    padding: 8px;
+}
+
+.video p{
+    font-size: 12px;
+}
+
+.video img{
+    border-radius: 9px;
+}
+
+.video img:hover{
+    border-radius: 0;
+    cursor: pointer;
+}
+
+.home:hover , .trending:hover , .sub:hover , .you:hover , .downloads:hover{
+    background-color: #212121;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.viewed:hover{
+    height: 36px;
+    width: 66px;
+    padding: 0 4px;
+    background-color: #212121;
+    font-size: 15px;
+    cursor: pointer;
+}
